@@ -40,6 +40,7 @@
             <button onclick="switchTab(3)" id="tab-3" class="flex-1 min-w-[70px] py-2.5 px-3 text-xs md:text-sm font-bold rounded-xl transition-all text-slate-600 hover:bg-slate-100 text-center">3일차</button>
             <button onclick="switchTab(4)" id="tab-4" class="flex-1 min-w-[70px] py-2.5 px-3 text-xs md:text-sm font-bold rounded-xl transition-all text-slate-600 hover:bg-slate-100 text-center">4일차</button>
             <button onclick="switchTab(5)" id="tab-5" class="flex-1 min-w-[70px] py-2.5 px-3 text-xs md:text-sm font-bold rounded-xl transition-all text-indigo-700 bg-indigo-50 hover:bg-indigo-100 text-center">🗺️ 지도</button>
+            <button onclick="switchTab(6)" id="tab-6" class="flex-1 min-w-[88px] py-2.5 px-3 text-xs md:text-sm font-bold rounded-xl transition-all text-emerald-700 bg-emerald-50 hover:bg-emerald-100 text-center">🚆 귀국·카페</button>
         </div>
 
             <!-- 1일차 컨텐츠 -->
@@ -402,6 +403,18 @@
                     <span class="text-xs font-semibold text-slate-400">10:55 ~ 13:00</span>
                     <h3 class="font-bold text-slate-800">나고야 출발 아시아나항공(OZ121) ➔ 인천 귀국</h3>
                 </div>
+
+                <div class="bg-white rounded-xl p-4 shadow-sm border-l-4 border-teal-500 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                    <div>
+                        <span class="text-xs font-semibold text-teal-600">13:30 ~ 15:00 · 귀국 후 마지막 코스</span>
+                        <h3 class="font-bold text-slate-800">인천공항 제2터미널 입국 ➔ 홍대입구역 ➔ 망원 나이트앤데이 카페</h3>
+                        <p class="text-sm text-slate-600 mt-1">공항철도 일반열차(약 58분)로 홍대입구역 이동 후 망원동 감성 카페 <b class="text-emerald-700">'나이트앤데이'</b>(서울 마포구 희우정로10길 15, 일요일 12:00~02:00)에서 여행 마무리</p>
+                    </div>
+                    <div class="flex flex-col gap-2 shrink-0 w-full md:w-auto">
+                        <button onclick="switchTab(6)" class="text-xs bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-3 py-2 rounded-lg transition-all whitespace-nowrap text-center shadow-sm">🚆 공항철도·최단경로·요금정산 상세보기 →</button>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=%EC%84%9C%EC%9A%B8+%EB%A7%88%ED%8F%AC%EA%B5%AC+%ED%9D%AC%EC%9A%B0%EC%A0%95%EB%A1%9C10%EA%B8%B8+15" target="_blank" rel="noopener noreferrer" class="text-xs bg-slate-100 hover:bg-emerald-50 text-emerald-700 font-semibold px-3 py-2 rounded-lg transition-all whitespace-nowrap text-center" onclick="window.open(this.href, '_blank'); return false;">📍 카페 길찾기 ↗</a>
+                    </div>
+                </div>
             </div>
         </div>
 
@@ -420,19 +433,267 @@
                 </div>
             </div>
         </div>
+
+        <!-- 6일차(귀국 공항철도 · 카페 최단경로 · 요금정산 탭) -->
+        <div id="content-6" class="tab-content space-y-6 hidden">
+            <!-- 상단 요약 카드 -->
+            <div class="bg-white rounded-2xl shadow-sm p-5 border border-slate-100">
+                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">12월 20일 (일) 귀국 후 이동 가이드</span>
+                <h2 class="text-xl font-bold mt-2 text-slate-900">인천공항 T2 ➔ 홍대입구역 ➔ 망원 나이트앤데이</h2>
+                <p class="text-sm text-slate-500 mt-1">공항철도 타는 법 · 홍대입구→카페 최단경로 · 요금 정산 완벽 정리</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4">
+                    <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                        <p class="text-[11px] font-semibold text-slate-400">총 소요시간</p>
+                        <p class="text-sm font-bold text-slate-800 mt-0.5">약 1시간 15~20분</p>
+                        <p class="text-[11px] text-slate-500 mt-0.5">공항철도 58분 + 이동 15~18분</p>
+                    </div>
+                    <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                        <p class="text-[11px] font-semibold text-slate-400">예상 교통비 (성인)</p>
+                        <p class="text-sm font-bold text-emerald-700 mt-0.5">5,250원 ~ 5,350원</p>
+                        <p class="text-[11px] text-slate-500 mt-0.5">교통카드 · 통합환승 기준</p>
+                    </div>
+                    <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                        <p class="text-[11px] font-semibold text-slate-400">목적지 · 영업시간</p>
+                        <p class="text-sm font-bold text-slate-800 mt-0.5">서울 마포구 희우정로10길 15</p>
+                        <p class="text-[11px] text-slate-500 mt-0.5">망원1차대림아파트 상가 · 일 12:00~02:00</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2 mt-4">
+                    <a href="https://www.google.com/maps/dir/?api=1&origin=Hongik+Univ.+Station&destination=%EC%84%9C%EC%9A%B8+%EB%A7%88%ED%8F%AC%EA%B5%AC+%ED%9D%AC%EC%9A%B0%EC%A0%95%EB%A1%9C10%EA%B8%B8+15&travelmode=transit" target="_blank" rel="noopener noreferrer" class="text-xs bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-3.5 py-2 rounded-xl shadow-sm transition-all" onclick="window.open(this.href, '_blank'); return false;">📍 구글지도 (홍대입구➔카페) ↗</a>
+                    <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%ED%9D%AC%EC%9A%B0%EC%A0%95%EB%A1%9C10%EA%B8%B8%2015" target="_blank" rel="noopener noreferrer" class="text-xs bg-slate-100 hover:bg-emerald-50 text-emerald-700 font-bold px-3.5 py-2 rounded-xl transition-all" onclick="window.open(this.href, '_blank'); return false;">🗺️ 네이버지도 위치 검색 ↗</a>
+                </div>
+            </div>
+
+            <!-- STEP 1: 인천공항 제2터미널 공항철도 타는 법 -->
+            <div class="bg-white rounded-2xl shadow-sm p-5 border border-slate-100 space-y-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-xs font-bold bg-indigo-600 text-white px-2.5 py-1 rounded-lg">STEP 1</span>
+                    <h3 class="text-lg font-bold text-slate-900">인천공항 제2터미널(T2)에서 공항철도 타는 법</h3>
+                </div>
+
+                <!-- 필독 경고 배너 -->
+                <div class="bg-rose-50 border border-rose-200 rounded-xl p-4 text-sm text-rose-900 space-y-1">
+                    <p class="font-bold text-rose-700">🚨 반드시 '일반열차(파란색 안내)' 탑승!</p>
+                    <p class="text-xs leading-relaxed text-rose-800">주황색 <b>직통열차(Express)</b>는 서울역까지 무정차로 운행해 <b>홍대입구역에 서지 않습니다.</b> 홍대입구역으로 갈 때는 무조건 <b>일반열차</b>를 타셔야 시간과 비용 낭비를 막을 수 있습니다.</p>
+                </div>
+
+                <!-- 4단계 동선 -->
+                <ol class="list-decimal pl-5 space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                    <li><b>1층 입국장 ➔ 지하 1층 교통센터:</b> 제2여객터미널 1층 입국장을 나와 <b>'공항철도 / 교통센터(Transportation Center)'</b> 이정표를 따라 에스컬레이터로 지하 1층 이동 <span class="text-xs text-slate-500">(T2는 터미널과 교통센터가 바로 연결되어 도보 약 5분)</span></li>
+                    <li><b>일반열차 개찰구(파란색) 진입:</b> 지하 1층에서 <b class="text-indigo-700">일반열차(All-Stop Train)</b> 개찰구에 교통카드 태그 <span class="text-xs text-slate-500">(1회용 교통카드는 옆 승차권 발매·충전기에서 구매)</span></li>
+                    <li><b>지하 3층 승강장 이동:</b> 에스컬레이터나 엘리베이터를 타고 지하 3층 <b>서울역 방면</b> 승강장으로 내려가 대기</li>
+                    <li><b>홍대입구역 하차:</b> 일반열차 탑승 후 <b>약 58~59분</b> 소요, 11번째 정차역인 <b class="text-indigo-700">홍대입구역</b>에서 하차</li>
+                </ol>
+
+                <!-- 일반열차 vs 직통열차 비교표 -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs text-left border border-slate-200 rounded-xl overflow-hidden">
+                        <thead class="bg-slate-100 text-slate-700">
+                            <tr>
+                                <th class="p-2.5 font-bold">구분</th>
+                                <th class="p-2.5 font-bold text-indigo-700">일반열차 (추천)</th>
+                                <th class="p-2.5 font-bold text-slate-500">직통열차</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-slate-600">
+                            <tr>
+                                <td class="p-2.5 font-semibold bg-slate-50">정차역</td>
+                                <td class="p-2.5 font-bold text-emerald-700">14개 전 역 정차 (홍대입구 O)</td>
+                                <td class="p-2.5">서울역 무정차 (홍대입구 X)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2.5 font-semibold bg-slate-50">소요 시간</td>
+                                <td class="p-2.5">약 58~59분 (홍대입구역)</td>
+                                <td class="p-2.5">서울역까지 51분 (역방향 재탑승 필요)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2.5 font-semibold bg-slate-50">요금 · 좌석</td>
+                                <td class="p-2.5">5,250원 (교통카드) · 자유석</td>
+                                <td class="p-2.5">별도 승차권(11,000~16,000원대) · 지정좌석제</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- STEP 2: 홍대입구역 -> 망원 나이트앤데이 카페 최단거리·추천 경로 -->
+            <div class="bg-white rounded-2xl shadow-sm p-5 border border-slate-100 space-y-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-xs font-bold bg-emerald-600 text-white px-2.5 py-1 rounded-lg">STEP 2</span>
+                    <h3 class="text-lg font-bold text-slate-900">홍대입구역 ➔ 망원 나이트앤데이 최단경로</h3>
+                </div>
+                <p class="text-xs text-slate-600 bg-slate-50 p-3 rounded-xl border border-slate-100 leading-relaxed">
+                    📍 <b>위치 포인트:</b> 나이트앤데이(<span class="font-semibold">서울 마포구 희우정로10길 15</span>)는 <b>합정역</b>(도보 9~10분, 약 610m)과 <b>망원역</b>(도보 10~12분, 약 690m) 사이 <b>망원1차대림아파트 상가동</b>에 위치해 있습니다.
+                </p>
+
+                <div class="space-y-3">
+                    <!-- 경로 1 -->
+                    <div class="rounded-xl p-4 border-2 border-emerald-500 bg-emerald-50/40 space-y-1.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="text-xs font-bold text-white bg-emerald-600 px-2.5 py-0.5 rounded-full">경로 ① 최단시간 &amp; 환승할인 추천</span>
+                            <span class="text-xs font-bold text-emerald-700">총 약 16~18분 · 추가요금 0~100원</span>
+                        </div>
+                        <h4 class="font-bold text-slate-800 text-sm">공항철도 홍대입구 ➔ 2호선 합정역(1정거장) ➔ 도보 9~10분</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            1. 공항철도 홍대입구역 하차 후 <b>개찰구를 나가지 않고</b> 지하 환승통로로 <b>2호선(합정·신도림 방면 외선순환)</b> 이동(도보 약 5분)<br>
+                            2. 1정거장(약 2분) 뒤 <b>합정역</b> 하차 ➔ <b>8번 출구</b>로 나와 희우정로 방면 직진·골목 진입(도보 약 610m, 9~10분)
+                        </p>
+                    </div>
+
+                    <!-- 경로 2 -->
+                    <div class="rounded-xl p-4 border border-slate-200 bg-white space-y-1.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="text-xs font-bold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded-full">경로 ② 도보 최소화 · 마을버스 환승</span>
+                            <span class="text-xs font-bold text-slate-600">총 약 15~18분 · 환승할인 적용</span>
+                        </div>
+                        <h4 class="font-bold text-slate-800 text-sm">홍대입구역 하차 태그 ➔ 마포16 / 마포09 마을버스 환승</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            • 공항철도 홍대입구역 <b>개찰구 하차 태그</b> 후 1번/9번 출구 인근 정류장에서 탑승 (30분 이내 동일 카드 승차 시 환승할인)<br>
+                            • <b>마포16번:</b> 합정역·망원동 방면 탑승 ➔ 대림아파트 인근 정류장 하차 후 도보 2~3분<br>
+                            • <b>마포09번:</b> 망원동 방면 탑승 ➔ '망원전철역' 또는 '구)망원우체국사거리' 하차 후 도보 7~8분<br>
+                            <span class="text-slate-500">※ 버스 배차·정류장 위치는 네이버지도/카카오맵에서 '희우정로10길 15' 길찾기로 바로 확인하세요.</span>
+                        </p>
+                    </div>
+
+                    <!-- 경로 3 -->
+                    <div class="rounded-xl p-4 border border-slate-200 bg-white space-y-1.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="text-xs font-bold text-slate-700 bg-slate-100 px-2.5 py-0.5 rounded-full">경로 ③ 직선 도보 최단거리</span>
+                            <span class="text-xs font-bold text-slate-600">약 22~25분 · 약 1.6km</span>
+                        </div>
+                        <h4 class="font-bold text-slate-800 text-sm">홍대입구역 1번 출구 ➔ 서교동·희우정로 도보 직진</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            짐이 가볍고 산책할 때 추천: 1번 출구 ➔ 양화로(합정 방면) 직진 ➔ 서교동사거리 ➔ 잔다리로·희우정로 골목 진입 ➔ <b>희우정로10길 15</b>
+                        </p>
+                    </div>
+
+                    <!-- 경로 4 -->
+                    <div class="rounded-xl p-4 border border-amber-200 bg-amber-50/40 space-y-1.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="text-xs font-bold text-amber-800 bg-amber-100 px-2.5 py-0.5 rounded-full">경로 ④ 캐리어 많을 때 최강 편의</span>
+                            <span class="text-xs font-bold text-amber-800">약 6~8분 · 약 5,000~6,000원</span>
+                        </div>
+                        <h4 class="font-bold text-slate-800 text-sm">홍대입구역 1번 출구 앞 택시 이용</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            1번 출구 앞 대로변(합정역 방면 차선)에서 택시 탑승 시 약 1.8km 거리로 기본요금 수준에 카페 바로 앞까지 편안하게 이동할 수 있습니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 아코디언 대안 경로 -->
+                <div class="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
+                    <button onclick="toggleAccordion('acc-6-dmc')" class="w-full p-3.5 text-left text-xs md:text-sm font-bold text-indigo-900 bg-indigo-50/70 flex justify-between items-center transition-all hover:bg-indigo-100">
+                        <span>💡 [대안 경로] 홍대입구 1정거장 전 'DMC역'에서 6호선 환승하기</span>
+                        <span id="icon-acc-6-dmc" class="text-indigo-600 font-bold transform transition-transform">▼</span>
+                    </button>
+                    <div id="acc-6-dmc" class="hidden p-4 text-xs text-slate-600 space-y-2 bg-white border-t border-slate-100 leading-relaxed">
+                        <p>• 공항철도 <b>디지털미디어시티(DMC)역</b>에서 내려 <b>6호선(응암·합정 방면)</b>으로 환승 후 2정거장 뒤 <b>망원역</b>에서 하차할 수 있습니다.</p>
+                        <p>• <b>망원역 2번 출구</b>에서 망원시장·희우정로 방향으로 도보 약 10분(약 690m) 이동하면 나이트앤데이에 도착합니다. (단, DMC역 환승통로 이동 거리가 긴 편이라 홍대입구➔합정역 경로가 보통 더 빠릅니다.)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STEP 3: 요금 정산 방법 상세 가이드 -->
+            <div class="bg-white rounded-2xl shadow-sm p-5 border border-slate-100 space-y-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-xs font-bold bg-indigo-600 text-white px-2.5 py-1 rounded-lg">STEP 3</span>
+                    <h3 class="text-lg font-bold text-slate-900">공항철도 · 환승 요금 정산 방법 상세 가이드</h3>
+                </div>
+
+                <!-- 요금 체계 요약표 -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs text-left border border-slate-200 rounded-xl overflow-hidden">
+                        <thead class="bg-slate-100 text-slate-700">
+                            <tr>
+                                <th class="p-2.5 font-bold">결제 수단 (성인 기준)</th>
+                                <th class="p-2.5 font-bold">인천공항 T2 ➔ 홍대입구역</th>
+                                <th class="p-2.5 font-bold">합정역 / 마을버스 환승 시</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-slate-600">
+                            <tr>
+                                <td class="p-2.5 font-semibold bg-slate-50">선·후불 교통카드 / 모바일</td>
+                                <td class="p-2.5 font-bold text-emerald-700">5,250원</td>
+                                <td class="p-2.5">5,250원 ~ 5,350원 (통합환승 자동 정산)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-2.5 font-semibold bg-slate-50">1회용 교통카드</td>
+                                <td class="p-2.5 font-bold text-slate-800">5,350원 <span class="text-[11px] font-normal text-slate-500">(+보증금 500원)</span></td>
+                                <td class="p-2.5">2호선 합정까지 1장 발권 가능 · <b>버스 환승할인 불가</b></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="text-xs text-slate-600 bg-indigo-50/70 p-3 rounded-xl border border-indigo-100 leading-relaxed">
+                    🧾 <b>요금 산정 원리:</b> 공항철도는 <b>영종도 독립운임 구간</b>(인천공항 T2~청라국제도시)과 <b>수도권 통합환승 구간</b>(청라국제도시~서울역·시내 지하철/버스)이 합쳐진 구조이며, 개찰구 <b>하차 태그 시 자동으로 합산 정산</b>됩니다.
+                </p>
+
+                <!-- 정산 방법 3카드 -->
+                <div class="space-y-3">
+                    <!-- 1. 선·후불 / 모바일 교통카드 -->
+                    <div class="rounded-xl p-4 border border-slate-200 space-y-2">
+                        <h4 class="font-bold text-slate-800 text-sm">1. 선·후불 교통카드 &amp; 모바일 교통카드 (가장 추천)</h4>
+                        <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed ml-1">
+                            <li>• <b>사용 가능 카드:</b> 후불교통 신용·체크카드, 티머니·캐시비, 아이폰 Apple Pay 티머니, 삼성페이</li>
+                            <li>• <b>지하철 ➔ 지하철(합정역) 환승:</b> 인천공항 T2 승차 태그 후 홍대입구역에서 개찰구를 나가지 않고 2호선 환승 ➔ <b>합정역 하차 태그 한 번</b>으로 전체 요금이 자동 정산됩니다.</li>
+                            <li>• <b>지하철 ➔ 마을버스(마포16·마포09) 환승:</b> 홍대입구역 개찰구 하차 태그 후 <b>30분 이내</b>에 <b>같은 카드</b>로 버스 승차 태그하면 기본요금이 면제되고 총 이동 거리 기준(초과 5km당 100원)으로 정산됩니다. <b class="text-indigo-700">버스 내릴 때도 반드시 하차 태그</b>하세요.</li>
+                            <li>• 💡 선불 교통카드는 잔액 부족으로 개찰구에 걸리지 않도록 공항에서 <b>최소 6,000원 이상</b> 충전해 두세요.</li>
+                        </ul>
+                    </div>
+
+                    <!-- 2. 기후동행카드 주의사항 -->
+                    <div class="rounded-xl p-4 border border-rose-200 bg-rose-50/50 space-y-1.5">
+                        <h4 class="font-bold text-rose-800 text-sm">2. 🚨 기후동행카드 주의사항 (인천공항 승차 불가!)</h4>
+                        <p class="text-xs text-rose-900 leading-relaxed">
+                            기후동행카드는 서울에서 출발해 인천공항에 <b>내리는 것(하차)만 가능</b>하며, <b>인천공항 1·2터미널역에서 서울 방향으로 타는 것(승차)은 개찰구가 차단되어 불가</b>합니다.<br>
+                            귀국 시에는 반드시 일반 선·후불 교통카드나 1회용 교통카드를 사용하세요. <span class="text-rose-700">(홍대입구에서 버스를 기후동행카드로 바꿔 태그하면 환승할인이 적용되지 않으므로, 일반 교통카드 1장으로 카페까지 이동하는 편이 유리합니다.)</span>
+                        </p>
+                    </div>
+
+                    <!-- 3. 1회용 교통카드 발권 및 보증금 환급 -->
+                    <div class="rounded-xl p-4 border border-slate-200 space-y-2">
+                        <h4 class="font-bold text-slate-800 text-sm">3. 1회용 교통카드 발권 및 보증금 500원 환급 방법</h4>
+                        <ol class="list-decimal pl-4 text-xs text-slate-600 space-y-1 leading-relaxed">
+                            <li>인천공항 T2 지하 1층 대합실 <b>'승차권 발매·교통카드 충전기'</b>에서 목적지 선택 <span class="text-slate-500">(2호선 환승 예정이면 처음부터 목적지를 <b>'합정'</b>으로 선택)</span></li>
+                            <li>운임 <b>5,350원</b> + 보증금 <b>500원</b> = 총 <b>5,850원</b> 결제 후 1회용 카드 수령</li>
+                            <li>도착역 개찰구 통과 후 대합실에 있는 <b>'보증금 환급기'</b>에 카드를 넣으면 <b>500원 현금 환급</b></li>
+                            <li class="text-amber-700">⚠️ 1회용 교통카드는 <b>버스 환승할인이 적용되지 않으므로</b>, 마을버스를 탈 경우 버스 요금을 별도로 내야 합니다.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- 4. 무인 정산기 사용법 아코디언 -->
+                <div class="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
+                    <button onclick="toggleAccordion('acc-6-settle')" class="w-full p-3.5 text-left text-xs md:text-sm font-bold text-indigo-900 bg-indigo-50/70 flex justify-between items-center transition-all hover:bg-indigo-100">
+                        <span>🛠️ [문제 해결] 잔액 부족 · 목적지 초과 · 태그 오류 시 정산기 사용법</span>
+                        <span id="icon-acc-6-settle" class="text-indigo-600 font-bold transform transition-transform">▼</span>
+                    </button>
+                    <div id="acc-6-settle" class="hidden p-4 text-xs text-slate-600 space-y-2 bg-white border-t border-slate-100 leading-relaxed">
+                        <p>• <b>선불카드 잔액 부족 / 1회용 카드 목적지 초과 시:</b> 하차 개찰구가 열리지 않으면 당황하지 말고 개찰구 안쪽에 있는 <b>무인 정산기(운임 정산기)</b>에 카드를 올려놓으세요. 부족한 차액만 현금/카드로 추가 결제하면 바로 개찰구를 통과할 수 있습니다.</p>
+                        <p>• <b>승차 태그 누락 / 인식 오류 시:</b> 개찰구 옆 <b>역무원 호출 버튼(도움벨)</b>을 누르면 원격으로 승차역을 확인해 즉시 정산 처리해 줍니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </main>
 
     <!-- 스크립트 -->
     <script>
         function switchTab(day) {
-            for (let i = 1; i <= 5; i++) {
+            for (let i = 1; i <= 6; i++) {
                 const contentEl = document.getElementById(`content-${i}`);
                 const btnEl = document.getElementById(`tab-${i}`);
                 if (contentEl) contentEl.classList.add('hidden');
                 if (btnEl) {
                     if (i === 5) {
-                        btnEl.classList.remove('bg-indigo-700', 'text-white');
-                        btnEl.classList.add('text-indigo-700', 'bg-indigo-50');
+                        btnEl.classList.remove('bg-indigo-700', 'text-white', 'shadow-sm');
+                        btnEl.classList.add('text-indigo-700', 'bg-indigo-50', 'hover:bg-indigo-100');
+                    } else if (i === 6) {
+                        btnEl.classList.remove('bg-emerald-600', 'text-white', 'shadow-sm');
+                        btnEl.classList.add('text-emerald-700', 'bg-emerald-50', 'hover:bg-emerald-100');
                     } else {
                         btnEl.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
                         btnEl.classList.add('text-slate-600', 'hover:bg-slate-100');
@@ -444,13 +705,17 @@
             if (activeContent) activeContent.classList.remove('hidden');
             if (activeBtn) {
                 if (day === 5) {
-                    activeBtn.classList.remove('text-indigo-700', 'bg-indigo-50');
-                    activeBtn.classList.add('bg-indigo-700', 'text-white');
+                    activeBtn.classList.remove('text-indigo-700', 'bg-indigo-50', 'hover:bg-indigo-100');
+                    activeBtn.classList.add('bg-indigo-700', 'text-white', 'shadow-sm');
+                } else if (day === 6) {
+                    activeBtn.classList.remove('text-emerald-700', 'bg-emerald-50', 'hover:bg-emerald-100');
+                    activeBtn.classList.add('bg-emerald-600', 'text-white', 'shadow-sm');
                 } else {
                     activeBtn.classList.remove('text-slate-600', 'hover:bg-slate-100');
                     activeBtn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
                 }
             }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function toggleAccordion(id) {
