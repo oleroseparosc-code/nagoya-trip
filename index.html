@@ -545,19 +545,51 @@
             <!-- 공항 가는 교통편 -->
             <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
                 <button onclick="toggleAccordion('acc-4-airport')" class="w-full p-4 text-left font-bold text-stone-800 bg-stone-100 flex justify-between items-center transition-all hover:bg-stone-200">
-                    <span>✈️ [상세보기] 나고야역에서 공항 가는 법</span>
+                    <span>✈️ [상세보기] 메이테쓰 나고야역 ➔ 공항 열차 시간표 &amp; 홈 번호 (일요일)</span>
                     <span id="icon-acc-4-airport" class="text-stone-600 font-bold transform transition-transform">▼</span>
                 </button>
-                <div id="acc-4-airport" class="hidden p-4 text-sm text-slate-600 space-y-3 bg-white border-t border-slate-100 leading-relaxed">
-                    <p>• 아이폰에 등록된 <b>Suica 또는 PASMO 카드</b>를 메이테츠 나고야역 개찰구 단말기에 태그합니다.</p>
-                    <p>• 메이테츠 공항 특급 또는 뮤스카이 탑승 시 환승 없이 약 32분 만에 [츄부국제공항역]에 도착합니다.</p>
+                <div id="acc-4-airport" class="hidden p-4 text-sm text-slate-600 space-y-4 bg-white border-t border-slate-100 leading-relaxed">
+                    <div class="space-y-2">
+                        <p class="font-bold text-slate-800">🚆 메이테쓰 나고야역 ➔ 주부국제공항 (일요일 오전 · 08:45 도착 목표)</p>
+                        <div class="space-y-2 text-xs">
+                            <div class="bg-emerald-50/60 border border-emerald-200 p-3 rounded-lg">
+                                <p class="font-bold text-emerald-800">⭐ 추천 ① 08:00 출발 (특급) ➔ 08:37경 도착 (약 37분)</p>
+                                <p class="text-slate-700 mt-0.5">별도 지정석 없이 <b>스이카만으로 일반차(3호차 이후)</b> 탑승 가능, 2시간 전에 여유 있게 도착!</p>
+                            </div>
+                            <div class="bg-stone-100/80 border border-stone-200 p-3 rounded-lg">
+                                <p class="font-bold text-stone-800">⭐ 추천 ② 08:19 출발 (뮤스카이 μ-SKY) ➔ 08:49 도착 (30분)</p>
+                                <p class="text-slate-700 mt-0.5">전 좌석 지정석이라 캐리어 두고 무조건 앉아 가기 좋음 <b>(스이카 + 뮤티켓 450엔)</b></p>
+                            </div>
+                            <ul class="space-y-1 text-slate-600 ml-1 pt-1">
+                                <li>• <b>조금 더 여유롭게:</b> <b>07:49 출발 (뮤스카이)</b> ➔ <b>08:19 도착</b> <span class="text-slate-500">(공항에서 아침·면세점 쇼핑하실 때)</span></li>
+                                <li>• <b>가장 늦어도:</b> <b>08:30 출발 (특급)</b> ➔ <b>09:05경 도착</b> <span class="text-rose-600">(제2터미널 이용 항공사면 도보 7분 추가 소요 → 08:19 이전 권장)</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <p class="font-bold text-slate-800">🚏 칸별 탑승 홈 번호 주의 (메이테쓰 나고야역)</p>
+                        <div class="bg-amber-50/70 border border-amber-200 p-3 rounded-lg text-xs space-y-2">
+                            <p>• <b class="text-emerald-800">4번 홈 — 08:00 특급 '일반차' (스이카만 사용):</b> 천장에 <b class="text-emerald-700">초록색 불</b>이 켜진 탑승 위치에서 대기하세요. 같은 홈에 다른 행선지 열차도 들어오므로 반드시 <b class="text-rose-700">「中部国際空港 (Chubu Int'l Airport)」</b> 행인지 확인하고 타세요!</p>
+                            <p>• <b class="text-stone-800">3번 홈 — 08:19 뮤스카이(μ-SKY) 또는 특급 '특별차':</b> 뮤티켓 지정석 전용 홈</p>
+                            <p>• <b>🧳 캐리어 엘리베이터 팁:</b> <b>서쪽 개찰구(西改札口)</b> 쪽에 엘리베이터가 있어 캐리어 이동이 가장 편합니다.</p>
+                        </div>
+                    </div>
+
+                    <p class="text-xs text-stone-700 bg-stone-100 p-2.5 rounded-lg">
+                        ⏰ <b>호텔 출발 추천:</b> 전날 주무시는 <b>로얄 파크 캔버스 나고야</b>에서 나고야역까지 도보 5~10분 소요되므로, <b>아침 07:35 ~ 07:45경</b> 호텔에서 나오시면 여유롭습니다.
+                    </p>
                 </div>
             </div>
 
             <div class="space-y-4">
                 <div class="bg-white rounded-xl p-4 shadow-sm border-l-4 border-stone-500">
-                    <span class="text-xs font-semibold text-slate-400">08:15 ~ 09:10</span>
-                    <h3 class="font-bold text-slate-800">로얄 파크 캔버스 나고야 체크아웃 ➔ 메이테츠 나고야역(도보 약 5분) ➔ 공항 이동</h3>
+                    <span class="text-xs font-semibold text-stone-600">07:35 ~ 08:50 · 아침 07:35~45 호텔 출발 추천</span>
+                    <h3 class="font-bold text-slate-800">로얄 파크 캔버스 나고야 체크아웃 ➔ 메이테쓰 나고야역 ➔ 공항 이동</h3>
+                    <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                        • <b>4번 홈</b> 08:00 특급 일반차(스이카만 · 초록색 불 · 08:37 도착) / <b>3번 홈</b> 08:19 뮤스카이(지정석 +450엔 · 08:49 도착)<br>
+                        • 캐리어 이동은 <b>서쪽 개찰구(西改札口)</b> 엘리베이터 이용 · 행선지 <b>中部国際空港</b> 확인 필수!
+                    </p>
                 </div>
 
                 <div class="bg-white rounded-xl p-4 shadow-sm border-l-4 border-emerald-500">
